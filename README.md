@@ -30,12 +30,33 @@ The system was **officially adopted by the Islamic University of Madinah**.
 - 💳 Payment page and an **electronic rental contract**
 - 🛠️ Submit a **maintenance request** with a photo
 - 📝 Submit a **complaint** with an attachment
-- 🔄 Contract renewal / clearance
+- 🔄 Contract renewal / evacuation (clearance) with term-based pricing
+- 📍 Housing priority based on the student's home region (distance from Madinah)
+- 📡 Track maintenance and complaint requests by request number
+- 💬 AI chatbot (Chatbase) that answers housing questions
 
 **Administration**
 - 👥 User management (add, edit, delete)
 - 📊 Admin dashboard for bookings and unit status
 - 📥 Monitor maintenance requests and complaints
+
+## 🖼️ Screenshots
+
+| Login | Home |
+|---|---|
+| ![Login](docs/screenshots/01-login.jpg) | ![Home](docs/screenshots/03-home.jpg) |
+| **Services** | **Room booking** |
+| ![Services](docs/screenshots/04-services.jpg) | ![Room booking](docs/screenshots/05-room-booking.jpg) |
+| **Payment** | **Electronic contract** |
+| ![Payment](docs/screenshots/06-payment.jpg) | ![Contract](docs/screenshots/07-e-contract.jpg) |
+| **Maintenance request** | **Complaint** |
+| ![Maintenance](docs/screenshots/08-maintenance-request.jpg) | ![Complaint](docs/screenshots/09-complaint.jpg) |
+| **Contract renewal** | **Track requests** |
+| ![Renewal](docs/screenshots/11-contract-renewal.jpg) | ![Track requests](docs/screenshots/13-track-requests.jpg) |
+| **Admin: housing units** | **AI chatbot** |
+| ![Admin units](docs/screenshots/14-admin-housing-units.jpg) | ![Chatbot](docs/screenshots/16-chatbot.jpg) |
+
+More screenshots are in [`docs/screenshots`](docs/screenshots).
 
 ## 🧱 Tech Stack
 
@@ -44,7 +65,9 @@ The system was **officially adopted by the Islamic University of Madinah**.
 | Front end | HTML5, CSS3, JavaScript |
 | Back end | PHP 8 (sessions, role-based pages) |
 | Database | MySQL / MariaDB |
-| Local server | XAMPP / WAMP |
+| Local server | XAMPP / WAMP, phpMyAdmin |
+| Chatbot | Chatbase (JavaScript embed) |
+| Methodology | Agile (5 sprints) |
 
 ## 📁 Project Structure
 
@@ -83,9 +106,11 @@ iu-housing-system/
 
 | Name | GitHub |
 |---|---|
-| Ahmed Al-Harbi | [@ahmedfahdalharbi](https://github.com/ahmedfahdalharbi) |
-| Naif Al-Sharif | [@naif-hawthan](https://github.com/naif-hawthan) |
-| Mamdouh Al-Badrani | |
+| Ahmed Fahad Al-Harbi | [@ahmedfahdalharbi](https://github.com/ahmedfahdalharbi) |
+| Naif Ahmed Al-Sharif | [@naif-hawthan](https://github.com/naif-hawthan) |
+| Mamdouh Salah Al-Badrani | |
+
+**Supervisor:** Dr. Oussama Benrhouma · Information Technology Department, College of Computer, Islamic University of Madinah
 
 ---
 
