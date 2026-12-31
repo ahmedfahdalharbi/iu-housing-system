@@ -1,0 +1,14 @@
+# Local settings and secrets
+.env
+config.local.php
+
+# User uploads (keep the folder only)
+src/uploads/*
+!src/uploads/.gitkeep
+
+# OS / editor files
+desktop.ini
+Thumbs.db
+.DS_Store
+.vscode/
+.idea/
